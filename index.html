@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viagem em português</title>
+<meta name="claude:search" content="App para practicar ejercicios de portugués con corrección inmediata. Se pueden pegar ejercicios por unidad y ganar kilómetros y sellos de pasaporte. Estilo de azulejos y viaje.">
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef5f8;--card:#fff;--ink:#102a43;--azul:#1554a0;--verde:#087a52;--sol:#ffc629;--coral:#c83c2b;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c1d2e;--card:#15304a;--ink:#eef5f8;--azul:#7fb6f5;--verde:#4fd3a0;--coral:#ff8a75}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1d2e;--card:#15304a;--ink:#eef5f8;--azul:#7fb6f5;--verde:#4fd3a0;--coral:#ff8a75}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 Nunito,sans-serif}
+header{background:#1554a0 radial-gradient(circle at 0 0,transparent 17px,#fff 18px 20px,transparent 21px) 0 0/40px 40px;border-bottom:8px solid var(--sol);padding:20px 16px;text-align:center}
+h1{display:inline-block;margin:0;padding:6px 18px;background:#fff;color:#1554a0;border-radius:40px 40px 6px 6px;font:400 1.6rem 'Yeseva One',serif}
+h2{font:400 1.4rem 'Yeseva One',serif;margin:8px 0}
+main{max-width:480px;margin:auto;padding:16px}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:2px solid var(--azul);background:var(--card);border-radius:12px;padding:10px 14px;font-weight:800}
+button.go{background:var(--sol);color:#102a43;border-color:var(--sol);width:100%;margin-top:10px}
+input,textarea{width:100%;padding:12px;border:2px solid var(--azul);border-radius:12px;background:var(--card)}
+.card{background:var(--card);border-radius:16px;padding:18px;margin:12px 0}
+.stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:10px}
+.stamps button{aspect-ratio:1;border-radius:50%;border-style:dashed;padding:0}
+.stamps .done{background:var(--sol);color:#102a43;border:4px double #102a43;transform:rotate(-9deg)}
+.stamps :disabled{opacity:.35;cursor:default}
+.keys{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+.keys button{padding:6px 0;width:38px}
+.bar{height:10px;background:var(--card);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--verde)}
+.ok{color:var(--verde);font-weight:800}.no{color:var(--coral);font-weight:800}
+.q{font-size:1.5rem;font-weight:800}
+.fly{position:fixed;top:-40px;font-size:28px;animation:f 1.8s ease-in forwards;pointer-events:none}
+@keyframes f{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fly{display:none}}
+</style></head><body>
+<header><h1>Viagem em português</h1></header><main id="m"></main>
+<script>
+let BASE=`# 1.1 Completa con el verbo ser
+1. ele ___ (ser) | é
+2. nós ___ (ser) | somos
+3. eu ___ (ser) | sou
+4. vocês ___ (ser) | são
+5. tu ___ (ser) | és
+6. ela ___ (ser) | é
+7. você ___ (ser) | é
+8. eles ___ (ser) | são
+9. eu e tu ___ (ser) | somos
+10. tu e elas ___ (ser) | são / sois`;
+const $=s=>document.querySelector(s),m=$('#m');
+const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+let S={km:0,done:{}};
+try{S={...S,...JSON.parse(localStorage.viagem||'{}')}}catch(e){}
+const save=()=>{try{localStorage.viagem=JSON.stringify(S)}catch(e){}};
+function parse(t){const o={};let c;for(let l of t.split('\n')){l=l.trim();let h=l.match(/^#\s*(\d+)\.(\d+)\s*(.*)/);
+if(h){c=o[+h[1]+'.'+ +h[2]]={u:+h[1],n:+h[2],t:h[3],q:[]};continue}
+const i=l.lastIndexOf('|');if(c&&i>0&&l.slice(i+1).trim())c.q.push([l.slice(0,i).replace(/^\d+[.)]\s*/,'').trim(),l.slice(i+1).trim()])}
+for(const k in o)if(!o[k].q.length)delete o[k];return o}
+const all=()=>parse(BASE);
+const rank=()=>['Turista','Mochileiro','Viajante','Explorador','Quase nativo'][Math.min(4,S.km/500|0)];
+function home(){const E=Object.entries(all());let h=`<div class="card"><h2>Seu passaporte</h2>${rank()}, ${S.km} km recorridos<br>Toca una unidad para viajar.</div><div class="stamps">`;
+for(let u=1;u<=54;u++){const x=E.filter(e=>e[1].u==u),d=x.length&&x.every(e=>S.done[e[0]]);h+=`<button class="${d?'done':''}" ${x.length?'':'disabled'} onclick="unit(${u})" aria-label="Unidad ${u}">${d?'✈️<br>':''}${u}</button>`}
+m.innerHTML=h+'</div>'}
+function unit(u){m.innerHTML=`<button onclick="home()">Volver al mapa</button><h2>Unidad ${u}</h2>`+Object.entries(all()).filter(e=>e[1].u==u).sort((a,b)=>a[1].n-b[1].n).map(([k,e])=>`<button class="go" onclick="play('${k}')">${S.done[k]?'✅ ':''}Ejercicio ${e.n}: ${esc(e.t)}</button>`).join('')}
+let G;
+function play(k){const e=all()[k];G={k,e,list:[...e.q].sort(()=>Math.random()-.5),total:e.q.length,hit:0,miss:0,streak:0};ask()}
+function ask(){const [q]=G.list[0];m.innerHTML=`<button onclick="unit(${G.e.u})">Salir</button> <span>${G.streak>1?'🔥 '+G.streak+' seguidas':''}</span><p>${esc(G.e.t)}</p><div class="bar"><i style="width:${G.hit/G.total*100}%"></i></div><div class="card"><p class="q">${esc(q)}</p><input id="a" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Tu respuesta"><div class="keys">${[...'áàâãéêíóôõúç'].map(c=>`<button onpointerdown="event.preventDefault()" onclick="key('${c}')">${c}</button>`).join('')}</div><div id="f" role="status"></div><button class="go" id="b" onclick="check()">Comprobar</button></div>`;
+$('#a').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();$('#b').click()}};$('#a').focus()}
+function key(c){const a=$('#a');if(a.readOnly)return;a.setRangeText(c,a.selectionStart,a.selectionEnd,'end');a.focus()}
+const norm=s=>s.normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'');
+const bare=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function check(){const v=norm($('#a').value);if(!v)return;const item=G.list.shift(),ans=item[1].split('/').map(norm),ok=ans.includes(v);
+if(ok){G.hit++;G.streak++;S.km+=10+(G.streak>2?5:0);ding();party(G.streak%5?3:15)}else{G.miss++;G.streak=0;G.list.push(item)}save();
+$('#f').innerHTML=ok?'<p class="ok">✅ Muito bem!</p>':`<p class="no">❌ ${ans.some(a=>bare(a)==bare(v))?'¡Casi! Revisa las tildes. ':''}Era: ${esc(item[1])}</p>`;
+$('#a').readOnly=true;const b=$('#b');b.textContent='Siguiente';b.onclick=()=>G.list.length?ask():end()}
+function end(){S.done[G.k]=1;S.km+=50;save();party(40);const u=G.e.u,full=Object.entries(all()).filter(e=>e[1].u==u).every(e=>S.done[e[0]]);
+m.innerHTML=`<div class="card"><h2>${full?'🛂 Sello de la unidad '+u+'!':'🏖️ Parabéns!'}</h2><p>${G.miss?'Terminaste, con '+G.miss+' tropiezos ya corregidos.':'⭐ Perfecto, sin un solo error.'}</p><p>+50 km de bono. Llevas ${S.km} km.</p><button class="go" onclick="play('${G.k}')">Repetir</button><button class="go" onclick="home()">Ver mi pasaporte</button></div>`}
+function party(n){for(let i=0;i<n;i++){const s=document.createElement('span');s.className='fly';s.textContent=['⭐','🌴','🥥','⚽','🐓','🌺'][Math.random()*6|0];s.style.left=Math.random()*92+'vw';s.style.animationDelay=Math.random()/2+'s';document.body.append(s);setTimeout(()=>s.remove(),2500)}}
+let AC;
+function ding(){try{AC=AC||new AudioContext();AC.resume();[660,880,1320].forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+i*.09;o.frequency.value=f;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.25)})}catch(e){}}
+home();
+fetch('ejercicios.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(Object.keys(parse(t)).length){BASE=t;if(!G)home()}}).catch(()=>{});
+</script></body></html>
