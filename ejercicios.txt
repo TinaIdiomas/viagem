@@ -13,7 +13,7 @@
 # 1.2 Completa com sou / és / é / somos / são
 1. A rosa ___ uma flor. | é
 2. O copo ___ de vidro. | é
-3. Eu ___ portuguesa e o João ___ brasileiro. | sou / é
+3. Eu ___ portuguesa e o João é brasileiro. | sou
 4. A mala ___ muito pesada. | é
 5. Estas malas ___ muito pesadas. | são
 6. Que dia ___ hoje? | é
