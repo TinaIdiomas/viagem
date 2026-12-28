@@ -65,7 +65,7 @@ function play(k){const e=all()[k];G={k,e,list:[...e.q].sort(()=>Math.random()-.5
 function ask(){const [q]=G.list[0];m.innerHTML=`<button onclick="unit(${G.e.u})">Salir</button> <span>${G.streak>1?'🔥 '+G.streak+' seguidas':''}</span><p>${esc(G.e.t)}</p><div class="bar"><i style="width:${G.hit/G.total*100}%"></i></div><div class="card"><p class="q">${esc(q)}</p><input id="a" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Tu respuesta"><div class="keys">${[...'áàâãéêíóôõúç'].map(c=>`<button onpointerdown="event.preventDefault()" onclick="key('${c}')">${c}</button>`).join('')}</div><div id="f" role="status"></div><button class="go" id="b" onclick="check()">Comprobar</button></div>`;
 $('#a').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();$('#b').click()}};$('#a').focus()}
 function key(c){const a=$('#a');if(a.readOnly)return;a.setRangeText(c,a.selectionStart,a.selectionEnd,'end');a.focus()}
-const norm=s=>s.normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'');
+const norm=s=>s.normalize('NFC').toLowerCase().replace(/[.,;!?]/g,'').replace(/\s+/g,' ').trim();
 const bare=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function check(){const v=norm($('#a').value);if(!v)return;const item=G.list.shift(),ans=item[1].split('/').map(norm),ok=ans.includes(v);
 if(ok){G.hit++;G.streak++;S.km+=10+(G.streak>2?5:0);ding();party(G.streak%5?3:15)}else{G.miss++;G.streak=0;G.list.push(item)}save();
