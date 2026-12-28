@@ -101,3 +101,69 @@
 13. (ela / de férias) | Ela está de férias
 14. (eles / à espera do autocarro) | Eles estão à espera do autocarro
 15. (vocês / não / em casa) | Vocês não estão em casa
+
+# 12.1 Complete com o verbo no P.P.S.
+1. ser / eu | fui
+2. ter / você | teve
+3. estar / ele | esteve
+4. ir / ela | foi
+5. ser / ele | foi
+6. ter / eu | tive
+7. estar / eu | estive
+8. ter / tu | tiveste
+9. ser / nós | fomos
+10. ir / eu | fui
+11. ser / eles | foram
+12. ter / nós | tivemos
+13. estar / você | esteve
+14. ir / tu | foste
+15. ter / ela | teve
+16. ser / vocês | foram
+17. estar / nós | estivemos
+18. ter / eles | tiveram
+19. estar / tu | estiveste
+20. ser / tu | foste
+21. ir / nós | fomos
+22. ter / vocês | tiveram
+23. ir / você | foi
+24. estar / eles | estiveram
+
+# 12.2 Responda com o verbo no P.P.S.
+1. A viagem foi boa? | Sim, foi / Foi / Sim, foi boa / Não, não foi / Não, não foi boa
+2. As férias foram divertidas? | Sim, foram / Foram / Sim, foram divertidas / Não, não foram / Não, não foram divertidas
+3. O filme foi bom? | Sim, foi / Foi / Sim, foi bom / Não, não foi / Não, não foi bom
+4. O espetáculo foi interessante? | Sim, foi / Foi / Sim, foi interessante / Não, não foi / Não, não foi interessante
+5. O exame foi difícil? | Sim, foi / Foi / Sim, foi difícil / Não, não foi / Não, não foi difícil
+6. Foste bom aluno na escola? | Sim, fui / Fui / Sim, fui bom aluno / Sim, fui boa aluna / Não, não fui
+7. O senhor teve muito trabalho? | Sim, tive / Tive / Sim, tive muito trabalho / Não, não tive
+8. Vocês tiveram dificuldades com os exercícios? | Sim, tivemos / Tivemos / Não, não tivemos
+9. Teve problemas no banco? | Sim, tive / Tive / Não, não tive
+10. O João teve boa nota no teste? | Sim, teve / Teve / Sim, teve boa nota / Não, não teve
+11. Teve aulas ontem? | Sim, tive / Tive / Sim, tive aulas / Não, não tive
+12. Tiveste frio de noite? | Sim, tive / Tive / Sim, tive frio / Não, não tive
+13. Vocês foram à escola? | Sim, fomos / Fomos / Sim, fomos à escola / Não, não fomos
+14. O senhor foi à reunião? | Sim, fui / Fui / Sim, fui à reunião / Não, não fui
+15. Foste à praia? | Sim, fui / Fui / Sim, fui à praia / Não, não fui
+16. Os senhores foram a Sintra? | Sim, fomos / Fomos / Sim, fomos a Sintra / Não, não fomos
+17. O Afonso foi para casa? | Sim, foi / Foi / Sim, foi para casa / Não, não foi
+18. Foste ao cinema? | Sim, fui / Fui / Sim, fui ao cinema / Não, não fui
+19. Vocês foram ao supermercado? | Sim, fomos / Fomos / Não, não fomos
+20. Vocês estiveram em casa ontem? | Sim, estivemos / Estivemos / Não, não estivemos
+21. Ele esteve no escritório? | Sim, esteve / Esteve / Não, não esteve
+22. Você esteve na festa do Pedro? | Sim, estive / Estive / Não, não estive
+23. O senhor esteve no Porto? | Sim, estive / Estive / Não, não estive
+24. Esteve doente? | Sim, estive / Estive / Não, não estive / Sim, esteve / Não, não esteve
+25. A senhora esteve na reunião? | Sim, estive / Estive / Não, não estive
+26. Estiveram com eles? | Sim, estivemos / Estivemos / Não, não estivemos
+
+# 12.3 Escreva frases sobre o passado
+1. Ele vai de carro para o trabalho. Ontem... | Ontem foi de carro para o trabalho / Ontem ele foi de carro para o trabalho
+2. Vou ao supermercado. Hoje de manhã... | Hoje de manhã fui ao supermercado / Fui ao supermercado
+3. Vamos ao cinema. Ontem à noite... | Ontem à noite fomos ao cinema / Fomos ao cinema
+4. Tenho um teste logo à tarde. Ontem à tarde... | Ontem à tarde tive um teste / Tive um teste
+5. Ela está doente. Na semana passada também... | Na semana passada também esteve doente / Na semana passada também ela esteve doente / Esteve doente
+6. Estou em casa hoje à noite. Ontem também... | Ontem também estive em casa / Ontem à noite também estive em casa / Estive em casa
+7. O Tomás é um bom aluno na escola. O irmão também... | O irmão também foi um bom aluno / O irmão também foi um bom aluno na escola / O irmão também foi
+8. Eles agora estão no Porto. No mês passado... em Lisboa. | No mês passado estiveram em Lisboa / No mês passado eles estiveram em Lisboa / Estiveram em Lisboa
+9. Estes exercícios são fáceis. Os de ontem... mais difíceis. | Os de ontem foram mais difíceis / Foram mais difíceis
+10. A Carina e o Eduardo vão a uma festa. No sábado passado também... | No sábado passado também foram a uma festa / Também foram a uma festa / Foram a uma festa
