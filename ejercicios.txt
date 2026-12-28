@@ -43,18 +43,61 @@
 13. (a caneta / da Lúcia) | A caneta é da Lúcia.
 
 # 1.4 Faça frases afirmativas ou negativas
-1. (Lisboa / a capital de Portugal) | Lisboa é a capital de Portugal.
-2. (eu / alemão) | Eu não sou alemão.
-3. (o cão / um animal selvagem) | O cão é um animal selvagem.
-4. (a gasolina / muito cara) | A gasolina é muito cara.
-5. (o avião / um meio de transporte rápido) | O avião é um meio de transporte rápido.
-6. (Portugal / um país grande) | Portugal não é um país grande.
-7. (nós / estrangeiros) | Nós somos estrangeiros.
-8. (hoje / quarta-feira) | Hoje não é quarta-feira.
-9. (este prédio / muito alto) | Este prédio não é muito alto.
-10. (os Alpes / na Ásia) | Os Alpes não são na Ásia.
-11. (a minha camisola / de lá) | A minha camisola é de lá.
-12. (vocês / economistas) | Vocês são economistas.
-13. (esta mala / pesada) | Esta mala é pesada.
-14. (o André e ele / amigos) | O André e ele são amigos.
-15. (o rio Tejo / em Portugal) | O rio Tejo é em Portugal.
+3. (o cão / um animal selvagem) | O cão não é um animal selvagem
+4. (a gasolina / muito cara) | A gasolina é muito cara
+5. (o avião / um meio de transporte rápido) | O avião é um meio de transporte rápido
+6. (Portugal / um país grande) | Portugal não é um país grande
+7. (nós / estrangeiros) | Nós somos estrangeiros / Nós não somos estrangeiros
+8. (hoje / quarta-feira) | Hoje é quarta-feira / Hoje não é quarta-feira
+9. (este prédio / muito alto) | Este prédio é muito alto / Este prédio não é muito alto
+10. (os Alpes / na Ásia) | Os Alpes não são na Ásia / Os Alpes não ficam na Ásia
+11. (a minha camisola / de lã) | A minha camisola é de lã / A minha camisola não é de lã
+12. (vocês / economistas) | Vocês são economistas / Vocês não são economistas
+13. (esta mala / pesada) | Esta mala é pesada / Esta mala não é pesada
+14. (o André e ele / amigos) | O André e ele são amigos / O André e ele não são amigos
+15. (o rio Tejo / em Portugal) | O rio Tejo é em Portugal / O rio Tejo fica em Portugal
+
+# 2.1 Complete com estou / estás / está / estamos / estão
+1. tu ___ | estás
+2. você ___ | está
+3. ele ___ | está
+4. nós ___ | estamos
+5. ela ___ | está
+6. vocês ___ | estão
+7. eu ___ | estou
+8. tu e ela ___ | estão / estais
+9. eles ___ | estão
+10. eu e ele ___ | estamos
+
+# 2.2 Complete com estou / estás / está / estamos / estão
+1. O tempo ___ muito bom. | está
+2. Ela ___ em casa. | está
+3. Os filhos ___ na escola. | estão
+4. Como ___ a senhora? | está
+5. ___ bem, obrigada. | estou
+6. Eu ___ com frio. Pode fechar a janela, por favor? | estou
+7. O dinheiro ___ dentro da carteira. | está
+8. Os livros ___ na pasta. | estão
+9. Eles ___ sentados à mesa. | estão
+10. Este bolo ___ ótimo. | está
+11. Os meus sapatos ___ sujos. | estão
+12. O Sr. Matos ___ no Porto. | está
+13. As lojas ___ abertas ao sábado. | estão
+14. Eu e a Ana ___ de férias. | estamos
+15. O trabalho já ___ pronto. | está
+
+# 2.3 Faça frases completas com o verbo estar
+2. (hoje / muito calor) | Hoje está muito calor / Está muito calor hoje
+3. (os meus amigos / na escola) | Os meus amigos estão na escola
+4. (eu / na sala de aula) | Eu estou na sala de aula / Estou na sala de aula
+5. (a sopa / não / muito quente) | A sopa não está muito quente
+6. (tu / cansado) | Tu estás cansado / Estás cansado
+7. (lá fora / muito frio) | Lá fora está muito frio / Está muito frio lá fora
+8. (o José / deitado / porque / doente) | O José está deitado porque está doente / O José está deitado, porque está doente
+9. (o almoço / pronto) | O almoço está pronto
+10. (o cão / não / com fome) | O cão não está com fome
+11. (eu e a Rita / com sono) | Eu e a Rita estamos com sono
+12. (a D. Graça / não / no escritório) | A D. Graça não está no escritório
+13. (ela / de férias) | Ela está de férias
+14. (eles / à espera do autocarro) | Eles estão à espera do autocarro
+15. (vocês / não / em casa) | Vocês não estão em casa
