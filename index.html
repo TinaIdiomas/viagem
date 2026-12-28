@@ -78,4 +78,29 @@ let AC;
 function ding(){try{AC=AC||new AudioContext();AC.resume();[660,880,1320].forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+i*.09;o.frequency.value=f;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.25)})}catch(e){}}
 home();
 fetch('ejercicios.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(Object.keys(parse(t)).length){BASE=t;if(!G)home()}}).catch(()=>{});
+  /* Saltar y marcar ejercicios */
+const askBase=ask, homeBase=home;
+ask=function(){
+  askBase();
+  const it=G.list[0], clave=G.k+' · '+it[0];
+  const saltar=()=>{
+    const i=G.list.indexOf(it);
+    if(i>=0){G.list.splice(i,1);G.total--}
+    G.list.length?ask():end();
+  };
+  const boton=(texto,accion)=>{
+    const b=document.createElement('button');
+    b.textContent=texto; b.onclick=accion; b.style.margin='10px 8px 0 0';
+    $('.card').append(b);
+  };
+  boton('⏭️ Saltar',saltar);
+  boton('🚩 Marcar error',()=>{S.flags=S.flags||{};S.flags[clave]=it[1];save();saltar()});
+};
+home=function(){
+  homeBase();
+  const f=Object.entries(S.flags||{});
+  if(!f.length)return;
+  m.insertAdjacentHTML('beforeend',`<div class="card"><h2>🚩 Para revisar</h2>${f.map(([k,r])=>`<p>${esc(k)}<br>Respuesta: ${esc(r)}</p>`).join('')}<button onclick="S.flags={};save();home()">Borrar lista</button></div>`);
+};
+home();
 </script></body></html>
